@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrightFuture School</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar container">
+        <div class="logo">BrightFuture School</div>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <ul id="navLinks" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content container">
+        <h1>Inspiring Young Minds for a Brighter Tomorrow</h1>
+        <p>
+          A caring and modern learning environment where students grow academically,
+          creatively, and socially.
+        </p>
+        <a href="#programs" class="btn">Explore Programs</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section container">
+        <h2>Why Choose BrightFuture?</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Experienced Teachers</h3>
+            <p>
+              Our dedicated staff combines expertise with compassion to support each
+              student's success.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Modern Facilities</h3>
+            <p>
+              Smart classrooms, science labs, and creative spaces designed for 21st-century learning.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Holistic Development</h3>
+            <p>
+              We nurture leadership, teamwork, and confidence through academics, arts, and sports.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="programs" class="section section-alt">
+        <div class="container">
+          <h2>Academic Programs</h2>
+          <div class="program-grid">
+            <div class="program">Elementary School</div>
+            <div class="program">Middle School</div>
+            <div class="program">High School</div>
+            <div class="program">STEM & Robotics</div>
+            <div class="program">Arts & Music</div>
+            <div class="program">Language Enrichment</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="events" class="section container">
+        <h2>Upcoming Events</h2>
+        <div class="events-list" id="eventsList"></div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="container contact-wrap">
+          <div>
+            <h2>Contact Us</h2>
+            <p>Email: info@brightfuture.edu</p>
+            <p>Phone: +1 (555) 123-4567</p>
+            <p>Address: 101 Learning Avenue, Knowledge City</p>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> BrightFuture School. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
